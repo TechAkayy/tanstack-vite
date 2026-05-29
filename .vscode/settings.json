@@ -7,5 +7,18 @@
   },
   "files.readonlyInclude": {
     "**/routeTree.gen.ts": true
+  },
+  "piny.project_settings": {
+    "open-pages": ["pinyfakepage.html"],
+    "tw-external-config": {
+      "external_source_url": null
+    },
+    "source-folders": null,
+    "preview-url": "http://localhost:3000",
+    "ai-project-brief": null,
+    "app-routes": {
+      "routes": ["/"],
+      "current_route": "/"
+    }
   }
 }
